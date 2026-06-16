@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Picker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="card">
+      <h1>Movie Picker</h1>
+      <p id="participantNotice" class="subtext"></p>
+
+      <div class="spinner-wrap">
+        <div id="spinner" class="spinner">?</div>
+      </div>
+
+      <div id="winner" class="winner"></div>
+
+      <div class="button-row stacked">
+        <button data-spin-type="movieModes">Spin Movie Type</button>
+        <button data-spin-type="genres">Spin Genre</button>
+        <button data-spin-type="years">Spin Year</button>
+        <a class="button secondary" href="index.html">Back Home</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="picker.js"></script>
+</body>
+</html>

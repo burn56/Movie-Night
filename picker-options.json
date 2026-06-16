@@ -1,0 +1,32 @@
+{
+  "movieModes": [
+    "Free choice",
+    "Genre",
+    "Choose two pick one",
+    "Year",
+    "Never seen"
+  ],
+  "genres": [
+    "Sci-fi",
+    "Adventure",
+    "Drama",
+    "Thriller",
+    "Horror",
+    "Romance",
+    "Action",
+    "Documentary"
+  ],
+  "years": [
+    "2020s",
+    "2010s",
+    "2000s",
+    "1990s",
+    "1980s",
+    "1970s",
+    "Classic"
+  ],
+  "horrorBlockedBy": [
+    "Avery",
+    "Nora"
+  ]
+}

@@ -1,0 +1,163 @@
+:root {
+  --bg: #111318;
+  --card: #1b1f2a;
+  --text: #f3f4f6;
+  --muted: #a7adba;
+  --accent: #f7c948;
+  --accent-dark: #b88b00;
+  --button: #2f6fed;
+  --button-hover: #2459c2;
+  --danger: #e85d75;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top, #252b3a, var(--bg));
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.card {
+  width: min(680px, 100%);
+  background: rgba(27, 31, 42, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 6vw, 4rem);
+  text-align: center;
+}
+
+.subtext {
+  margin: 0 0 24px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.checkbox-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 14px 16px;
+  border-radius: 14px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkbox-item input {
+  width: 20px;
+  height: 20px;
+}
+
+.spinner-wrap {
+  display: grid;
+  place-items: center;
+  margin: 26px 0;
+}
+
+.spinner {
+  width: min(360px, 82vw);
+  height: min(360px, 82vw);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  text-align: center;
+  font-size: clamp(2rem, 9vw, 4.75rem);
+  font-weight: 800;
+  color: #111318;
+  background: conic-gradient(from 0deg, #f7c948, #f97068, #70d6ff, #b8f7d4, #f7c948);
+  border: 10px solid rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 0 0 8px rgba(0, 0, 0, 0.14), 0 18px 40px rgba(0, 0, 0, 0.35);
+  transition: transform 0.12s linear;
+}
+
+.spinner.spinning {
+  animation: spinPulse 0.18s linear infinite;
+}
+
+@keyframes spinPulse {
+  from { transform: rotate(0deg) scale(1); }
+  to { transform: rotate(18deg) scale(1.015); }
+}
+
+.winner {
+  min-height: 40px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.button-row.stacked {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+button,
+.button {
+  border: 0;
+  border-radius: 14px;
+  padding: 14px 20px;
+  background: var(--button);
+  color: white;
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+}
+
+button:hover,
+.button:hover {
+  background: var(--button-hover);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.secondary {
+  background: rgba(255, 255, 255, 0.11);
+}
+
+.secondary:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.warning {
+  color: var(--danger);
+}
